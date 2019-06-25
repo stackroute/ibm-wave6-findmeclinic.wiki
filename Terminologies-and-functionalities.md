@@ -11,8 +11,8 @@ Doctor:
 
 Lab:
 -> Register
-->Login
+-> Login
 
 Pharmacy:
 -> Register
-->Login
+-> Login
