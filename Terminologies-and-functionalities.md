@@ -7,10 +7,12 @@ Patient:
 Doctor:
 -> Register.
 -> Login.
--> View and update profile.
+-> Get Appointments
 
 Lab:
--> 
+-> Register
+->Login
 
 Pharmacy:
--> 
+-> Register
+->Login
