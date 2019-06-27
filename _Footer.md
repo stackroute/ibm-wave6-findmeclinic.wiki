@@ -1,2 +1,0 @@
-Recommendation Service:
-Search Service:
