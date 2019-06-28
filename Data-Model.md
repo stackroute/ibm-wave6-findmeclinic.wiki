@@ -1,13 +1,3 @@
-1.Reviewer Login:
-
-     reviewer:
-         {
-	emailId:String
-	password:String
-	role:String
-     }
-
-
 Authentication service:
 1.User Login: 
 
@@ -17,15 +7,17 @@ Authentication service:
       Password:String
     }
 
-Doctor: {
+    Doctor:
+         {
         Email:String
         Password:String
-        }
+    }
 
-Clinic: {
+    Clinic:
+          {
         Email:String
         Password:String
-        }
+    }
 
 User Service:
 
