@@ -80,7 +80,7 @@ Doctor{
 Name:String
 Email:String
 Phone:Int
-Time Slot:
+Time Slot:Time
 User{
      Name:String
      Phone:Int
