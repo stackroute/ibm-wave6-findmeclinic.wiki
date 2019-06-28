@@ -1,5 +1,4 @@
 Authentication service:
-1.User Login: 
 
     User:
        {
