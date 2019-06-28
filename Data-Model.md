@@ -1,3 +1,13 @@
+1.Reviewer Login:
+
+     reviewer:
+         {
+	emailId:String
+	password:String
+	role:String
+     }
+
+
 Authentication service:
 User: {
       Email:String
