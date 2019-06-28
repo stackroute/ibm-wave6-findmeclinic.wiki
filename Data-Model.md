@@ -54,45 +54,52 @@ Doctor Service:
 
 Resource Service:
 
-Clinic: {
+     Clinic:
+           {
         Clinic Name:String
         Email:String
         Phone:Int
         Password:String
         Image:byte[]
-        Address: {
+        Address:
+               {
                  City:String
                  State:String
                  Pincode:Int
-                 }
         }
-
-Lab: {
      }
 
-Pharmacy: {
-          }
+     Lab:
+        {
+     }
+
+     Pharmacy:
+             {
+     }
 
 Appointment Service:
 
-User: {
+     User:
+         {
       Name:String
       Email:String
       Phone:Int
       Time Slot:Time
-      }
+     }
 
-Doctor: {
+     Doctor:
+           {
         Name:String
         Email:String
         Phone:Int
         Time Slot:Time
-        User: {
+        User:
+             {
               Name:String
               Phone:Int
               Time Slot:Time
-              }
         }
+     }
 
 
 
