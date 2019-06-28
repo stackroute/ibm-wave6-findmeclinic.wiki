@@ -50,6 +50,7 @@ Clinic{
 Clinic Name:String
 Email:String
 Phone:Int
+Password:String
 Image:byte[]
 Address{
         City:String
