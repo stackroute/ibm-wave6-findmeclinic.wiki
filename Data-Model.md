@@ -9,10 +9,13 @@
 
 
 Authentication service:
-User: {
+1.User Login: 
+
+    User:
+       {
       Email:String
       Password:String
-      }
+    }
 
 Doctor: {
         Email:String
