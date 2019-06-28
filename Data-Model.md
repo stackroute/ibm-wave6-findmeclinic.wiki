@@ -1,8 +1,8 @@
 Authentication service:
-User{
-Email:String
-Password:String
-}
+User: {
+      Email:String
+      Password:String
+    }
 
 Doctor{
 Email:String
