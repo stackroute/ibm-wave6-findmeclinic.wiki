@@ -21,16 +21,18 @@ Authentication service:
 
 User Service:
 
-User Profile: {
+    User Profile:
+                {
               Name:String
               Phone:Int
               Email:String
               Password:String
-              }
+    }
 
 Doctor Service:
 
-Doctor Profile: {
+     Doctor Profile:
+                   {
                 Name:String
                 Phone:Int
                 Gender:String
@@ -38,7 +40,8 @@ Doctor Profile: {
                 Medical License:String
                 Password:String
                 Profile Image:byte[]
-                Address: {
+                Address:
+                       {
                          Clinic Name:String
                          City:String
                          State:String
@@ -46,8 +49,8 @@ Doctor Profile: {
                          Phone:Int
                          Email:String
                          Image:byte[]
-                         }
-                }
+                 }
+      }
 
 Resource Service:
 
