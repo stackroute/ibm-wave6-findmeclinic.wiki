@@ -1,28 +1,33 @@
 Authentication service:
 
-              {
+    {
        Role:Patient/Doctor
-       Email:amit123@gmail.com
+       Email: amit123@gmail.com
        Password:******
     }
 
     
 Patient Service:
-
-              Registration:
                 {
-              Name:Preeti
-              Age:26
+              Name: Preeti
+              Date_Of_Birth:1997-06-28
               Gender:Female
               Phone:9876543210
-              Email:preeti123@gmail.com
-              Password:******
-    }
+              Email: preeti123@gmail.com
+              Appointments:[
+                            {
+                              Doctor Name:
+                              Date:
+                              Time:
+                              Clinic Name:
+                              Address:
+                             }
+                          ]
+               }
 
 Doctor Service:
 
-                Registeration:
-                   {
+                {
                 Name:Kabir Singh
                 Gender:Male
                 Phone:9876543210
@@ -41,7 +46,16 @@ Doctor Service:
                          Pincode:560095
                        
                  }
-      }
+               Appointments:[
+                            {
+                             Patient Name:
+                             Phone:
+                             Date:
+                             Time:
+                            }
+                            ]
+             }
+
 
 
 Book Appointment Service:
@@ -80,8 +94,7 @@ Book Appointment Service:
 Search Service:
 
             {
-          Area:Koramangala
-          Specialisation:Cardiologist
+       
     }
 
 Recommendation Service:
