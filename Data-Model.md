@@ -93,11 +93,18 @@ Book Appointment Service:
 
 
 Search Service:
-
-            {
-       
-    }
-
+{
+    Doctors:[
+             {
+               Name:
+               Specialization:
+               Clinic name:
+               Address:
+               Image:
+              },
+            ]
+     
+}
 Recommendation Service:
 
            {
