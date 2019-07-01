@@ -36,8 +36,8 @@ Doctor Service:
                        {
                          State:Karnataka
                          City:Bangalore
-                         Address Line 1:5th Block Koramangala
-                         Address Line 2:1st Cross Bennarghatta
+                         Address Line:5th Block
+                         Area:Koramangala
                          Pincode:560095
                        
                  }
