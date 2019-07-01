@@ -74,7 +74,7 @@ Book Appointment Service:
            Pincode:560095
         }
       }
-   }
+    }
 
 
 Search Service:
@@ -82,12 +82,13 @@ Search Service:
             {
           Area:Koramangala
           Specialisation:Cardiologist
+    }
 
 Recommendation Service:
 
            {
          City:Bangalore
-}
+    }
 
 
 
