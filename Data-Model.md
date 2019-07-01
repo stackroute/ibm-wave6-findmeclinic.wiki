@@ -104,8 +104,8 @@ Search Service:
                Image:
               },
             ]
-     
-   }
+      }
+
 Recommendation Service:
 
            {
