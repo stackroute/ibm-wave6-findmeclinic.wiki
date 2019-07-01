@@ -34,9 +34,10 @@ Doctor Service:
                 Phone:9876543210
                 Medical License:MN123
                 Profile Image:
+                Qualification:MBBS,FRCS
                 Specialisation:Cardiologist
+                Practise_started_date:2000-06-28
                 Email:kabir123@gmail.com
-                Password:******
                 Clinic Name:NIMS
                 Address:
                        {
@@ -50,6 +51,8 @@ Doctor Service:
                Appointments:[
                             {
                              Patient Name:
+                             Age:
+                             Gender:
                              Phone:
                              Date:
                              Time:
@@ -99,9 +102,11 @@ Search Service:
              {
                Name:
                Specialization:
+               Qualificationn:
                Clinic name:
                Address:
                Image:
+               Practise_started_date:2000-06-28
               },
             ]
       }
