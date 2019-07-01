@@ -17,8 +17,8 @@ Patient Service:
               Email: preeti123@gmail.com
               Appointments:[
                             {
-                              Doctor Name:
-                              Date:
+                              Doctor Name:Kabir Singh
+                              Date:2019-07-
                               Time:
                               Clinic Name:
                               Address:
