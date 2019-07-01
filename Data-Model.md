@@ -1,110 +1,86 @@
 Authentication service:
-
-    User:
        {
-      Email:String
-      Password:String
+       Role:Patient/Doctor
+       Email:amit123@gmail.com
+       Password:******
     }
 
-    Doctor:
-         {
-        Email:String
-        Password:String
-    }
-
-    Clinic:
-          {
-        Email:String
-        Password:String
-    }
-
-User Service:
-
-    User Profile:
+    
+Patient Service:
+              Registration:
                 {
-              Name:String
-              Phone:Int
-              Email:String
-              Password:String
+              Name:Preeti
+              Age:26
+              Gender:Female
+              Phone:9876543210
+              Email:preeti123@gmail.com
+              Password:******
     }
 
 Doctor Service:
-
-     Doctor Profile:
+                Registeration:
                    {
-                Name:String
-                Phone:Int
-                Gender:String
-                Specialization:String
-                Medical License:String
-                Password:String
-                Profile Image:byte[]
+                Name:Kabir Singh
+                Gender:Male
+                Phone:9876543210
+                Medical License:MN123
+                Profile Image:
+                Specialisation:Cardiologist
+                Email:kabir123@gmail.com
+                Password:******
+                Clinic Name:NIMS
                 Address:
                        {
-                         Clinic Name:String
-                         City:String
-                         State:String
-                         Pincode:Int
-                         Phone:Int
-                         Email:String
-                         Image:byte[]
+                         State:Karnataka
+                         City:Bangalore
+                         Address Line 1:5th Block Koramangala
+                         Address Line 2:1st Cross Bennarghatta
+                         Pincode:560095
+                       
                  }
       }
 
-Resource Service:
 
-     Clinic:
-           {
-        Clinic Name:String
-        Email:String
-        Phone:Int
-        Password:String
-        Image:byte[]
-        Address:
-               {
-                 City:String
-                 State:String
-                 Pincode:Int
-        }
-     }
-
-     Lab:
-        {
-     }
-
-     Pharmacy:
-             {
-     }
-
-Appointment Service:
-
-     User:
+Book Appointment Service:
+     Date:2019-07-01
+     Time:02:30 PM
+     
+     Patient:
          {
-      Name:String
-      Email:String
-      Phone:Int
-      Time Slot:Time
+      Name:Preeti
+      Age:26
+      Gender:Female
+      Email:preeti123@gmail.com
+      Phone:9876543210
      }
 
      Doctor:
            {
-        Name:String
-        Email:String
-        Phone:Int
-        Time Slot:Time
-        User:
-             {
-              Name:String
-              Phone:Int
-              Time Slot:Time
+        Name:Kabir Singh
+        Phone:9876543210
+        Specialization:Cardiologist
+        Clinic Name:NIMS
+        Address:
+              {
+           State:Karnataka
+           City:Bangalore
+           Address Line 1:5th Block Koramangala
+           Address Line 2:1st Cross Bennarghatta
+           Pincode:560095
         }
-     }
+      }
 
 
 
 Search Service:
+            {
+          Area:Koramangala
+          Specialisation:Cardiologist
 
 Recommendation Service:
+           {
+         City:Bangalore
+}
 
 
 
