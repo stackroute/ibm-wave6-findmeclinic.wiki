@@ -20,6 +20,7 @@ Patient Service:
     }
 
 Doctor Service:
+
                 Registeration:
                    {
                 Name:Kabir Singh
