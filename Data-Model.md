@@ -8,6 +8,7 @@ Authentication service:
 
     
 Patient Service:
+
               Registration:
                 {
               Name:Preeti
