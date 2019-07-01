@@ -102,7 +102,6 @@ Search Service:
              {
                Name:
                Specialization:
-               Qualificationn:
                Clinic name:
                Address:
                Image:
