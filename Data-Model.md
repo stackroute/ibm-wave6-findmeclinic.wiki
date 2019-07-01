@@ -106,7 +106,7 @@ Search Service:
                Clinic name:
                Address:
                Image:
-               Practise_started_date:2000-06-28
+               Practice_started_date:2000-06-28
               },
             ]
       }
