@@ -45,6 +45,7 @@ Doctor Service:
 
 
 Book Appointment Service:
+
                 {
      Date:2019-07-01
      Time:02:30 PM
@@ -77,11 +78,13 @@ Book Appointment Service:
 
 
 Search Service:
+
             {
           Area:Koramangala
           Specialisation:Cardiologist
 
 Recommendation Service:
+
            {
          City:Bangalore
 }
