@@ -42,6 +42,7 @@ Doctor Service:
 
 
 Book Appointment Service:
+                {
      Date:2019-07-01
      Time:02:30 PM
      
@@ -69,7 +70,7 @@ Book Appointment Service:
            Pincode:560095
         }
       }
-
+   }
 
 
 Search Service:
