@@ -1,5 +1,5 @@
 Authentication service:
-                  {
+              {
        Role:Patient/Doctor
        Email:amit123@gmail.com
        Password:******
