@@ -19,9 +19,8 @@ Patient Service:
                             {
                               Doctor Name:Kabir Singh
                               Date:2019-07-01
-                              Time:
-                              Clinic Name:
-                              Address:
+                              Clinic Name:Regency Clinic
+                              Address:89/43 D Block,Preet Vihar
                              }
                           ]
                }
@@ -50,12 +49,12 @@ Doctor Service:
                  }
                Appointments:[
                             {
-                             Patient Name:
-                             Age:
-                             Gender:
-                             Phone:
-                             Date:
-                             Time:
+                             Patient Name:Preeti
+                             Date_Of_Birth:1997-06-28
+                             Gender:Female
+                             Phone:9876543210
+                             Date:2019-6-2
+                             Time:6:00-9:00
                             }
                             ]
              }
@@ -65,14 +64,14 @@ Doctor Service:
 Book Appointment Service:
 
                 {
-      Booking Id:NM001
-      Date:2019-07-01
+      Booking Id:001
+      Date:2019-07-02
       Time:02:30 PM
-     
+      
        Patient:
        {
       Name:Preeti
-      Age:26
+      Date_Of_Birth:1997-06-28
       Gender:Female
       Email:preeti123@gmail.com
       Phone:9876543210
@@ -80,20 +79,11 @@ Book Appointment Service:
 
      Doctor:
            {
-        Name:Kabir Singh
-        Phone:9876543210
-        Specialization:Cardiologist
-        Clinic Name:NIMS
-        Address:
-              {
-           State:Karnataka
-           City:Bangalore
-           Address Line:5th Block
-           Area:Koramangala
-           Pincode:560095
+        Name: Kabir Singh
+        Email: kabir123@gmail.com
         }
       }
-    }
+    
 Recommendation Service:
 
            {
