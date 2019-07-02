@@ -65,17 +65,14 @@ Doctor Service:
 Book Appointment Service:
 
                 {
-     Date:2019-07-01
-     Time:02:30 PM
-     
-     Patient:
-         {
+  
       Name:Preeti
       Age:26
       Gender:Female
       Email:preeti123@gmail.com
       Phone:9876543210
-     }
+      Date:2019-07-01
+      Time:02:30 PM
 
      Doctor:
            {
