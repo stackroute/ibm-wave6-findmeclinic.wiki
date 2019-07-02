@@ -121,7 +121,7 @@ Search Service:
 Recommendation Service:
 
            {
-         City:Bangalore
+      
     }
 
 
