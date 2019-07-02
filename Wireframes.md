@@ -1,1 +1,1 @@
-https://drive.google.com/drive/folders/18tnf1SeCdn2MEvssA9jGmATJXrTftr_u
+https://drive.google.com/open?id=18tnf1SeCdn2MEvssA9jGmATJXrTftr_u
