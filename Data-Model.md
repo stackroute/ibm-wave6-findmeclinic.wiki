@@ -98,18 +98,26 @@ Book Appointment Service:
 Search Service:
 
        {
-      Doctors:[
-             {
-               Name:
-               Specialization:
-               Clinic name:
-               Address:
-               Image:
-               Practice_started_date:2000-06-28
-              },
-            ]
-      }
-
+      Doctors:
+         { 
+          Area:
+            {
+             Specialization:
+                    {
+                       [
+                           {
+                              Name:
+                              Specialization:
+                              Clinic name:
+                              Address:
+                              Image:
+                              Practice_started_date:2000-06-28
+                           },
+                       ]
+                   }
+             }
+          }
+  
 Recommendation Service:
 
            {
