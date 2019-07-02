@@ -9,7 +9,6 @@
                                     State:Karnataka
                                     City:Bangalore
                                     Address Line:5th Block
-                                    Area:Koramangala
                                     Pincode:560095
                    
                                   }
@@ -25,7 +24,6 @@
                                     State:Karnataka
                                     City:Bangalore
                                     Address Line:6th Block
-                                    Area:Koramangala
                                     Pincode:560095
                    
                                   }
