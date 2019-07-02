@@ -65,7 +65,7 @@ Doctor Service:
 Book Appointment Service:
 
                 {
-      Booking Id
+      Booking Id:NM001
       Date:2019-07-01
       Time:02:30 PM
      
