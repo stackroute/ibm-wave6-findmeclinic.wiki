@@ -66,7 +66,7 @@ Book Appointment Service:
                 {
       Booking Id:001
       Date:2019-07-02
-      Time:02:30 PM
+      
       
        Patient:
        {
