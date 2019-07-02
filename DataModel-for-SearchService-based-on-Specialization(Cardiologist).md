@@ -1,7 +1,7 @@
 
   Specialization:[
 
-           Doctor:
+          Doctor:
                    {
                       Name: Kabir
                       Specialization: cardiologist
