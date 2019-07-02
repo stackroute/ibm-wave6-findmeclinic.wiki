@@ -68,7 +68,7 @@ Book Appointment Service:
       Booking Id
       Date:2019-07-01
       Time:02:30 PM
-
+     
        Patient:
        {
       Name:Preeti
