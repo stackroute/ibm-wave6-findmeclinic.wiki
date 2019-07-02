@@ -1,6 +1,5 @@
-
-   Specialization:[
-          Doctor:
+    Specialization:[
+           Doctor:
                    {
                       Name: Kabir
                       Specialization: cardiologist
@@ -10,7 +9,7 @@
                                 State:Karnataka
                                 City:Bangalore
                                 Address Line:5th Block
-                                Area:Marthalli
+                                Area:Koramangala
                                 Pincode:560095
                
                               }
@@ -26,7 +25,7 @@
                                 State:Karnataka
                                 City:Bangalore
                                 Address Line:6th Block
-                                Area:Koramangala
+                                Area:Marthalli
                                 Pincode:560095
                
                               }
@@ -34,5 +33,4 @@
                       Practice_started_date:1998-06-28
                     }
                  }
-
-              ]
+             ]
