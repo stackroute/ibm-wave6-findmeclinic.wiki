@@ -18,7 +18,7 @@ Patient Service:
               Appointments:[
                             {
                               Doctor Name:Kabir Singh
-                              Date:2019-07-
+                              Date:2019-07-01
                               Time:
                               Clinic Name:
                               Address:
