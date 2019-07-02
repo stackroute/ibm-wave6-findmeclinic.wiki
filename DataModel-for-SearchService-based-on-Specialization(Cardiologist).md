@@ -2,7 +2,6 @@
            Doctor:
                    {
                       Name: Kabir
-                      Specialization: cardiologist
                       Clinic name: Apollo
                       Address:
                              {
@@ -18,7 +17,6 @@
                     },
                    {
                       Name: Rahul
-                      Specialization: cardiologist
                       Clinic name: NIMS
                       Address:
                              {
