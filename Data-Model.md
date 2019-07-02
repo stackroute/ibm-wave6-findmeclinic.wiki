@@ -49,14 +49,18 @@ Doctor Service:
                  }
                Appointments:[
                             {
+                             Date:2019-07-02
+                             Time:6:00-9:00
+                             [
+                             {
                              Patient Name:Preeti
                              Date_Of_Birth:1997-06-28
                              Gender:Female
                              Phone:9876543210
-                             Date:2019-07-02
-                             Time:6:00-9:00
-                            }
+                             }
                             ]
+                           }
+                          ]
              }
 
 
@@ -68,20 +72,20 @@ Book Appointment Service:
       Date:2019-07-02
       
       
-       Patient:
+       Patient:[
        {
       Name:Preeti
       Date_Of_Birth:1997-06-28
       Gender:Female
       Email:preeti123@gmail.com
       Phone:9876543210
-      }
-
-     Doctor:
+      Doctor:
            {
         Name: Kabir Singh
         Email: kabir123@gmail.com
         }
+       }
+       ]
       }
     
 Recommendation Service:
