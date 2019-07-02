@@ -18,7 +18,7 @@ Patient Service:
               Appointments:[
                             {
                               Doctor Name:Kabir Singh
-                              Date:2019-07-01
+                              Date:2019-07-02
                               Clinic Name:Regency Clinic
                               Address:89/43 D Block,Preet Vihar
                              }
@@ -53,7 +53,7 @@ Doctor Service:
                              Date_Of_Birth:1997-06-28
                              Gender:Female
                              Phone:9876543210
-                             Date:2019-6-2
+                             Date:2019-07-02
                              Time:6:00-9:00
                             }
                             ]
